@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T14:45:21.341Z",
-  "oddsWeight": 0,
+  "generated": "2026-12-31T13:22:31.813Z",
+  "oddsWeight": 0.3,
   "marketWeight": 0,
   "measuredGameweeks": {
-    "odds": 12,
-    "market": 11
+    "odds": 13,
+    "market": 12
   },
   "minGameweeks": 2
 }
